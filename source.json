@@ -1,6 +1,16 @@
 {
   "owner": "vn7n24fzkq",
   "repo": "github-profile-summary-cards",
-  "version": "",
-  "url": "https://github.com/vn7n24fzkq/github-profile-summary-cards"
+  "version": "v0.14.0",
+  "commit_sha": "b3a5e6338c3e18d17c57d7e5e14748681ae433b0",
+  "url": "https://github.com/vn7n24fzkq/github-profile-summary-cards",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/vn7n24fzkq/github-profile-summary-cards/v0.14.0/sha256-744c8f68e87f8e16902036d00f28907529b0e7871c1a491143ca59e06d269339.tar.gz",
+    "sha256": "744c8f68e87f8e16902036d00f28907529b0e7871c1a491143ca59e06d269339",
+    "size_bytes": 2978037
+  }
 }
